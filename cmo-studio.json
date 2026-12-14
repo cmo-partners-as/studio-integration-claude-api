@@ -1,0 +1,55 @@
+{
+  "name": "Claude Messages API with streaming and prompt caching",
+  "description": "Call Claude through the Messages API with streaming and a prompt-caching system block. Node.js, no SDK, no dependencies.",
+  "runtime": "node",
+  "size": "small",
+  "database": false,
+  "mail": false,
+  "category": "AI agents",
+  "author": "mhemrwq7",
+  "env": [
+    {
+      "name": "ANTHROPIC_API_KEY",
+      "description": "Your Anthropic API key. Create it at https://platform.claude.com under API keys.",
+      "secret": true
+    },
+    {
+      "name": "ANTHROPIC_MODEL",
+      "description": "Optional. The model id. Empty: claude-sonnet-5-5.",
+      "secret": false
+    },
+    {
+      "name": "ACCESS_TOKEN",
+      "description": "Made for you at the deploy: a random token that protects POST /api/chat. Send it as Authorization: Bearer <token>. Keep it private.",
+      "secret": true,
+      "generate": true
+    },
+    {
+      "name": "SYSTEM_PROMPT",
+      "description": "Optional. Instructions sent with every request, e.g. You answer in one short paragraph.",
+      "secret": false
+    }
+  ],
+  "asks": [
+    "Set my Anthropic key and deploy this",
+    "Change SYSTEM_PROMPT so it answers as a support agent",
+    "Show the last hour of logs"
+  ],
+  "seo": {
+    "audience_problem": "For developers and small teams who want Claude behind their own endpoint without learning an SDK first. One small Node.js service with streaming, a protected API and prompt caching already wired in, ready to change into a support drafter, a product guide or a rewriter.",
+    "use_cases": [
+      "Draft replies to support questions from your own guide text",
+      "Stream a chat answer to a web page",
+      "Rewrite or summarize text sent from another app",
+      "Add a product guide chat to a shop"
+    ],
+    "search_phrases": [
+      "claude api example",
+      "claude streaming node",
+      "anthropic messages api node.js",
+      "claude prompt caching example",
+      "claude api without sdk"
+    ],
+    "limitations": "One model call per request, no tools and no conversation storage. The caller sends the history in every request."
+  }
+}

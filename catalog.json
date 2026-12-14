@@ -1,0 +1,16 @@
+{
+  "slug": "claude-api",
+  "name": "Claude Messages API with streaming and prompt caching",
+  "category": "ai",
+  "summary": "Call Claude through the Messages API with streaming and a prompt-caching system block. Node.js, no SDK, no dependencies.",
+  "usedIn": [
+    "CMO Studio",
+    "Badstueshop"
+  ],
+  "language": "Node.js",
+  "needs": [
+    "ANTHROPIC_API_KEY",
+    "ACCESS_TOKEN"
+  ],
+  "deployable": true
+}
