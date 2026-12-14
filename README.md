@@ -77,4 +77,4 @@ This is a web app with a `cmo-studio.json`, so it can be deployed from its repos
 
 ## Credit
 
-Built by CMO Partners. **Used in:** CMO Studio, Badstueshop.
+Built by CMO Partners. **Used in:** [CMO Studio](https://studio.cmopartners.co/), [Badstueshop](https://badstueshop.no/).
